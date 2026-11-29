@@ -4,6 +4,15 @@ Website for **Rehoboth Cafe**, an Ethiopian cafe at **2737 Danforth Ave, Toronto
 
 It is a 6-page site in plain HTML, CSS and vanilla JavaScript, with no build step and no framework. It is hosted on GitHub Pages at **https://rehobothcafe.com/** (repo `BiniyamETH/rehoboth-cafe`, branch `main`). Every push to `main` deploys automatically.
 
+### Cleanup — 28 November 2026
+
+- Removed the visible "design placeholder" photo-credit notes (Tibs Firfir on the homepage and menu, the Drinks coffee pour on the menu, and the matching gallery line). The images themselves are unchanged.
+- Removed the Breakfast banner on the menu, because it repeated the Firfir thumbnail. Its unused phone crops (`img/firfir-rehoboth-phone-{720,1080}.{webp,jpg}`) were deleted.
+- The homepage slideshow's Ful photo now has its own alt text, different from the Ful menu-preview card.
+- The injera explainer, gluten-free FAQ (and its JSON-LD), menu notice and `llms.txt` now say: "Our kitchen also handles wheat, so we can't guarantee dishes are free from cross-contact. Please tell us about any allergies."
+- Removed `GlutenFreeDiet` from Chechebsa in the menu JSON-LD, because the kitchen can't rule out wheat cross-contact. The visible "Gluten-free option" tag and teff wording are unchanged. No other dish had a gluten-free diet label. `priceRange` stays `$$`.
+- No titles, meta descriptions, headings, URLs or business JSON-LD were changed, so the 24 Nov SEO update can still be measured.
+
 ### Search Console SEO update — 24 November 2026
 
 - The 28-day Search Console report (26 Oct–22 Nov 2026: 38 clicks, 1.67K impressions, average position 11.3) showed that most impressions come from breakfast, brunch and "near me" searches, such as "breakfast near me" (111 impressions, position 12.4) and "brunch near me" (26, position 5.7). Searches with "Ethiopian" in them brought only about 20 impressions. The homepage gets 97% of impressions.
@@ -153,7 +162,7 @@ The result: at least one dish name and price is on the first screen of every pho
   - responsive sizes for the storefront, Gallery platter and Kitfo images
 - **Map:** the map on Visit & Contact loads lazily.
 - **Fonts:** self-hosted in `fonts/` with `font-display: swap`, so text shows straight away in the phone's own font and switches when the site fonts arrive. There are no requests to Google Fonts.
-- **Phone-sized photos on the menu:** each dish thumbnail has 120, 160 and 240px versions (`*-thumb-120.webp`, `*-thumb-160.webp`, `*-thumb.webp`) and phones pick the smallest one that is still sharp; the Breakfast and Lunch & Dinner photos have phone versions cut to the wide strip shape (`*-phone-{720,1080}.webp`); the top banner has a phone crop (`ethiopian-platter-injera-mobile.webp`, 640×400). On a typical Android phone the menu's first-screen images dropped from 261 KB to 152 KB, and the whole scrolled menu from 503 KB to 262 KB.
+- **Phone-sized photos on the menu:** each dish thumbnail has 120, 160 and 240px versions (`*-thumb-120.webp`, `*-thumb-160.webp`, `*-thumb.webp`) and phones pick the smallest one that is still sharp; the Lunch & Dinner photo has phone versions cut to the wide strip shape (`*-phone-{720,1080}.webp`); the top banner has a phone crop (`ethiopian-platter-injera-mobile.webp`, 640×400). On a typical Android phone the menu's first-screen images dropped from 261 KB to 152 KB, and the whole scrolled menu from 503 KB to 262 KB.
 - **Older phones:** every photo has a JPEG copy next to its WebP. Pages use `<picture>` with `<source type="image/webp">` first and a JPEG `<img>`, so iOS 13 and earlier (no WebP) still show photos while modern browsers keep downloading WebP only. Standalone images are wrapped in `<picture class="webp-fallback">`, which uses `display: contents` so the layout is unchanged. `script.js` works on iPhones before iOS 14 (older media-query listener, and no nav highlight or fade-ins without `IntersectionObserver`), the gallery opens photos as normal links where `<dialog>` is missing (Safari before 15.4), and the homepage "Open now" badge re-checks every minute. Overlay CSS avoids `inset` so the menu banner stays readable before iOS 14.5. The menu stays fully readable with JavaScript turned off.
 - **Speed (Lighthouse, simulated phone, before and after the Oct 2026 speed work):**
 
