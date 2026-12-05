@@ -754,6 +754,7 @@ h2 { font-family: var(--serif); font-weight: 700; color: var(--red); font-size: 
 .faq-list details { background: var(--cream-2); border-radius: 10px; padding: 0 20px; }
 .faq-list summary { cursor: pointer; list-style: none; padding: 18px 28px 18px 0; position: relative; font-family: var(--serif); font-weight: 700; color: var(--red); font-size: 1.1rem; }
 .faq-list summary::-webkit-details-marker { display: none; }
+.faq-q { margin: 0; font: inherit; color: inherit; }
 .faq-list summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-family: var(--sans); font-size: 1.5rem; font-weight: 300; color: var(--gold-dark); }
 .faq-list details[open] summary::after { content: "\2212"; }
 .faq-list details p { padding: 0 0 18px; line-height: 1.55; font-weight: 300; }
