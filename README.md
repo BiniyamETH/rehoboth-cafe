@@ -4,6 +4,8 @@ Website for **Rehoboth Cafe**, an Ethiopian cafe at **2737 Danforth Ave, Toronto
 
 It is a 6-page site in plain HTML, CSS and vanilla JavaScript, with no build step and no framework. It is hosted on GitHub Pages at **https://rehobothcafe.com/** (repo `BiniyamETH/rehoboth-cafe`, branch `main`). Every push to `main` deploys automatically.
 
+> **Picking this up?** Start with [NEXT-STEPS.md](NEXT-STEPS.md).
+
 ### Listing links and FAQ headings — 5 December 2026
 
 - Every "Google Maps" / "Read reviews" / "Google listing" link and the `hasMap` JSON-LD on Home, About, Visit and Order now go to the Business Profile itself (`https://maps.google.com/?cid=4611536118844118917`) instead of a Maps search.
