@@ -194,6 +194,6 @@
     document.addEventListener('visibilitychange', () => { if (!document.hidden) updateBadge(); });
   }
 
-  const year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
+  const thisYear = new Date().getFullYear();
+  document.querySelectorAll('#year, .year').forEach((el) => { el.textContent = thisYear; });
 })();
