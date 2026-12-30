@@ -28,11 +28,8 @@ Start here next session. The full history is in [README.md](README.md).
 
 ## To do
 
-### 1. Late December 2026: re-check, then change titles
-Titles are frozen until the 24 Nov update has been measured. Re-check the 28-day report in late December and compare it with the snapshot above. Then:
-- **Homepage title:** `Rehoboth Cafe | Ethiopian Restaurant & Brunch on the Danforth, Toronto`. "Ethiopian restaurant danforth/toronto" ranks around 19, and the current title doesn't say "restaurant".
-- **Visit title:** `Hours & Directions | Rehoboth Cafe, 2737 Danforth Ave, Toronto` (it has no location now).
-- Update the matching `og:title` and the `sitemap.xml` lastmod.
+### 1. Late January 2027: measure the 29 Dec title change
+The homepage and Visit titles changed on 29 Dec 2026. Leave titles alone until then, and compare with this baseline (1 – 28 Dec 2026): 33 clicks, 2.25K impressions, average position 11.2; "ethiopian restaurant danforth" 26.5, "ethiopian restaurant toronto" 16.7, "breakfast danforth" 13.6, "brunch danforth" 23.8.
 
 ### 2. Bing Webmaster Tools (you, ~5 min)
 Import rehobothcafe.com from Google Search Console at <https://www.bing.com/webmasters>. This also covers AI tools that use Bing's results.

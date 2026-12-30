@@ -6,6 +6,12 @@ It is a 6-page site in plain HTML, CSS and vanilla JavaScript, with no build ste
 
 > **Picking this up?** Start with [NEXT-STEPS.md](NEXT-STEPS.md).
 
+### Homepage and Visit titles — 29 December 2026
+
+- New homepage title (adds "Restaurant", drops "Coffee" and "Toronto") and Visit title (adds the address), with matching `og:title` and sitemap dates. See [SEO](#seo).
+- Search Console, 29 Nov – 28 Dec 2026 (previous 30 days in brackets): 37 clicks (39), 2.43K impressions (1.9K), CTR 1.5% (2%), average position 11.4 (12).
+- Leave titles alone until late January 2027, then compare with these numbers.
+
 ### Listing links and FAQ headings — 5 December 2026
 
 - Every "Google Maps" / "Read reviews" / "Google listing" link and the `hasMap` JSON-LD on Home, About, Visit and Order now go to the Business Profile itself (`https://maps.google.com/?cid=4611536118844118917`) instead of a Maps search.
@@ -143,11 +149,11 @@ The result: at least one dish name and price is on the first screen of every pho
 
 ### SEO
 - **Page titles:**
-  - Home: `Rehoboth Cafe | Ethiopian Breakfast, Brunch & Coffee, Danforth Toronto`
+  - Home: `Rehoboth Cafe | Ethiopian Restaurant, Breakfast & Brunch, Danforth`
   - Menu: `Ethiopian Breakfast, Brunch & Lunch Menu & Prices | Rehoboth Cafe`
   - About: `About Rehoboth Cafe | Ethiopian Cafe on Danforth, Toronto`
   - Gallery: `Ethiopian Food Photos | Rehoboth Cafe, Danforth Toronto`
-  - Visit: `Hours & Directions | Rehoboth Cafe, 2737 Danforth Ave`
+  - Visit: `Hours & Directions | Rehoboth Cafe, 2737 Danforth Ave, Toronto`
   - Order: `Ethiopian Food for Pickup | Rehoboth Cafe, Danforth Toronto`
 - **Every page** has its own meta description, one H1, a canonical link, and Open Graph and Twitter tags.
 - **Business details for Google:** `Restaurant` + `CafeOrCoffeeShop` JSON-LD on the homepage with name, alternate names, cuisines (including Breakfast and Brunch), address, phone, hours, map coordinates, map link and menu link.
